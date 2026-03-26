@@ -1,0 +1,18 @@
+			@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+			@import url("components/container.css");
+			@import url("components/banner.css");
+			@import url("components/button.css");
+			@import url("components/avatar.css");
+			@import url("components/card.css"); 
+			@import url("components/cards-container.css");
+			body {
+				font-family: 'lato', sans-serif;
+				font-size: 18px;
+				background: #67747a;
+				background: linear-gradient(90deg,rgba(103, 116, 122, 1) 0%, rgba(74, 72, 67, 1) 50%, rgba(38, 34, 18, 1) 100%);
+			}
+
+			h1,h2 {
+				font-family: roboto, sans-serif;
+				font-weight: bold;
+			}
